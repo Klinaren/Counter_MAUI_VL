@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Counter.MainPage">
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Label
+                Text="Licznik poniżej"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+            <Label
+                Text="0"
+                x:Name="counterLabel"
+                Style="{StaticResource SubHeadline}"
+                SemanticProperties.HeadingLevel="Level2"
+                SemanticProperties.Description="" />
+            <Button 
+                x:Name="MinusBtn"
+                Text="-"
+                Clicked="MinusClickedBtn"
+                HorizontalOptions="Fill"/>
+            <Button 
+                x:Name="PlusBtn"
+                Text="+"
+                Clicked="PlusClickedBtn"
+                HorizontalOptions="Fill"/>
+            <Label 
+                Text="Dodaj Nowy Licznik"
+                x:Name="NameCounter"
+                Style="{StaticResource SubHeadline}"/>
+            <Entry
+                x:Name="CounterName"
+                Placeholder="Podaj nazwę nowego licznika"/>
+            <Button 
+                x:Name="NewCounterNameBtn"
+                Text="Dodaj Licznik"
+                Clicked="AddNewCounterBtn"/>
+
+            <VerticalStackLayout x:Name="CountersContainer" Spacing="15"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
